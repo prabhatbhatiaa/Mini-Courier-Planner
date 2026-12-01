@@ -28,7 +28,7 @@ P08      G         4.5kg     2     100m    20.7
 P11      C         5.0kg     1     120m    10.0
 
 --- Stage Timings (ms) ---
-  sorting_ms    : 0.031 ms
-  knapsack_ms   : 0.077 ms
-  dijkstra_ms   : 0.178 ms
-  routing_ms    : 0.053 ms
+  sorting_ms    : 0.038 ms
+  knapsack_ms   : 0.135 ms
+  dijkstra_ms   : 0.149 ms
+  routing_ms    : 0.044 ms

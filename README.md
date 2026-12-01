@@ -74,7 +74,21 @@ docs/           DESIGN.md, REPORT.md, screenshots/
 | **Phase 4:** Performance & Testing | `tests/test_courier.py`, `benchmarks/benchmark.py` | `outputs/benchmarks/`, `04_unit_tests.png` |
 | **Phase 5:** Final Report & Demo | `courier/cli.py`, `scripts/capture_outputs.py` | [docs/REPORT.md](docs/REPORT.md), `docs/screenshots/` |
 
-## Visuals & Proof Screenshots
+## Terminal Output & Test Proofs
+
+#### 1. Courier Plan (`data/small`, 15 kg capacity)
+![Small dataset plan output](docs/screenshots/01_plan_small.png)
+
+#### 2. Dijkstra Shortest-Path Query (`D -> J`)
+![Dijkstra shortest path query](docs/screenshots/02_path_query.png)
+
+#### 3. Multi-Dataset Demo (`small`, `medium`, `large`)
+![Multi-dataset demo output](docs/screenshots/03_demo_all.png)
+
+#### 4. Unit Test Suite (`unittest -v`)
+![Unit tests passing](docs/screenshots/04_unit_tests.png)
+
+## Visuals & Benchmark Charts
 
 <details>
 <summary><strong>Route Maps & Packing Plans (Small, Medium, Large)</strong></summary>
@@ -99,16 +113,6 @@ docs/           DESIGN.md, REPORT.md, screenshots/
 ![Knapsack DP scaling](outputs/benchmarks/knapsack.png)
 ![TSP runtime](outputs/benchmarks/tsp_runtime.png)
 ![Pipeline stage breakdown](outputs/benchmarks/pipeline_stages.png)
-
-</details>
-
-<details>
-<summary><strong>Terminal Output & Unit Test Proofs</strong></summary>
-
-![Small dataset plan output](docs/screenshots/01_plan_small.png)
-![Dijkstra shortest path query](docs/screenshots/02_path_query.png)
-![Multi-dataset demo output](docs/screenshots/03_demo_all.png)
-![Unit tests passing](docs/screenshots/04_unit_tests.png)
 
 </details>
 

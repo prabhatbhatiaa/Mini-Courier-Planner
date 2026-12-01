@@ -43,7 +43,7 @@ P018     N27       5.0kg     4      79m    41.4
 ... (17 more deferred parcels)
 
 --- Stage Timings (ms) ---
-  sorting_ms    : 0.099 ms
-  knapsack_ms   : 0.650 ms
-  dijkstra_ms   : 1.119 ms
-  routing_ms    : 0.146 ms
+  sorting_ms    : 0.097 ms
+  knapsack_ms   : 0.649 ms
+  dijkstra_ms   : 0.998 ms
+  routing_ms    : 0.089 ms

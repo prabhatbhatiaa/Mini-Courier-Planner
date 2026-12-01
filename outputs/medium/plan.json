@@ -897,9 +897,9 @@
     81
   ],
   "timings_ms": {
-    "sorting_ms": 0.099,
-    "knapsack_ms": 0.65,
-    "dijkstra_ms": 1.119,
-    "routing_ms": 0.146
+    "sorting_ms": 0.097,
+    "knapsack_ms": 0.649,
+    "dijkstra_ms": 0.998,
+    "routing_ms": 0.089
   }
 }
