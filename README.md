@@ -5,6 +5,28 @@
 
 ![Route map for the small dataset](outputs/small/route_map.png)
 
+<details>
+<summary><strong>Route Maps & Packing Plans (Small, Medium, Large)</strong></summary>
+
+| Dataset | Route Map | Packing Plan |
+|---|---|---|
+| **Small** (10 nodes, 15 kg) | ![Small route map](outputs/small/route_map.png) | ![Small packing plan](outputs/small/packing_plan.png) |
+| **Medium** (40 nodes, 40 kg) | ![Medium route map](outputs/medium/route_map.png) | ![Medium packing plan](outputs/medium/packing_plan.png) |
+| **Large** (200 nodes, 100 kg) | ![Large route map](outputs/large/route_map.png) | ![Large packing plan](outputs/large/packing_plan.png) |
+
+</details>
+
+<details>
+<summary><strong>Benchmark & Scaling Charts</strong></summary>
+
+| Sorting | Knapsack DP |
+|---|---|
+| ![Sorting comparison](outputs/benchmarks/sorting.png) | ![Knapsack DP scaling](outputs/benchmarks/knapsack.png) |
+| **TSP Runtime** | **Pipeline Stage Breakdown** |
+| ![TSP runtime](outputs/benchmarks/tsp_runtime.png) | ![Pipeline stage breakdown](outputs/benchmarks/pipeline_stages.png) |
+
+</details>
+
 ## How It Works
 Given a list of pending parcels (`parcels.csv`) and a city road network (`graph.json`), the planner runs a four-stage pipeline to build a single delivery trip:
 
@@ -87,34 +109,6 @@ docs/           DESIGN.md, REPORT.md, screenshots/
 
 #### 4. Unit Test Suite (`unittest -v`)
 ![Unit tests passing](docs/screenshots/04_unit_tests.png)
-
-## Visuals & Benchmark Charts
-
-<details>
-<summary><strong>Route Maps & Packing Plans (Small, Medium, Large)</strong></summary>
-
-#### Small Dataset (10 nodes, 15 kg)
-![Small packing plan](outputs/small/packing_plan.png)
-
-#### Medium Dataset (40 nodes, 40 kg)
-![Medium route map](outputs/medium/route_map.png)
-![Medium packing plan](outputs/medium/packing_plan.png)
-
-#### Large Dataset (200 nodes, 100 kg)
-![Large route map](outputs/large/route_map.png)
-![Large packing plan](outputs/large/packing_plan.png)
-
-</details>
-
-<details>
-<summary><strong>Benchmark & Scaling Charts</strong></summary>
-
-![Sorting comparison](outputs/benchmarks/sorting.png)
-![Knapsack DP scaling](outputs/benchmarks/knapsack.png)
-![TSP runtime](outputs/benchmarks/tsp_runtime.png)
-![Pipeline stage breakdown](outputs/benchmarks/pipeline_stages.png)
-
-</details>
 
 ---
 
