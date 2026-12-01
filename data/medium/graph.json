@@ -1,0 +1,651 @@
+{
+  "nodes": [
+    {
+      "id": "N0",
+      "name": "Depot",
+      "x": 0.0,
+      "y": 0.0,
+      "is_depot": true
+    },
+    {
+      "id": "N1",
+      "name": "Stop-1",
+      "x": 14.33,
+      "y": 1.04,
+      "is_depot": false
+    },
+    {
+      "id": "N2",
+      "name": "Stop-2",
+      "x": 6.45,
+      "y": 5.33,
+      "is_depot": false
+    },
+    {
+      "id": "N3",
+      "name": "Stop-3",
+      "x": 16.43,
+      "y": 15.14,
+      "is_depot": false
+    },
+    {
+      "id": "N4",
+      "name": "Stop-4",
+      "x": 19.8,
+      "y": 2.38,
+      "is_depot": false
+    },
+    {
+      "id": "N5",
+      "name": "Stop-5",
+      "x": 9.63,
+      "y": 1.14,
+      "is_depot": false
+    },
+    {
+      "id": "N6",
+      "name": "Stop-6",
+      "x": 5.23,
+      "y": 11.43,
+      "is_depot": false
+    },
+    {
+      "id": "N7",
+      "name": "Stop-7",
+      "x": 1.07,
+      "y": 4.8,
+      "is_depot": false
+    },
+    {
+      "id": "N8",
+      "name": "Stop-8",
+      "x": 14.56,
+      "y": 12.29,
+      "is_depot": false
+    },
+    {
+      "id": "N9",
+      "name": "Stop-9",
+      "x": 5.27,
+      "y": 13.25,
+      "is_depot": false
+    },
+    {
+      "id": "N10",
+      "name": "Stop-10",
+      "x": 18.01,
+      "y": 0.64,
+      "is_depot": false
+    },
+    {
+      "id": "N11",
+      "name": "Stop-11",
+      "x": 17.93,
+      "y": 15.6,
+      "is_depot": false
+    },
+    {
+      "id": "N12",
+      "name": "Stop-12",
+      "x": 7.86,
+      "y": 3.86,
+      "is_depot": false
+    },
+    {
+      "id": "N13",
+      "name": "Stop-13",
+      "x": 21.21,
+      "y": 7.78,
+      "is_depot": false
+    },
+    {
+      "id": "N14",
+      "name": "Stop-14",
+      "x": 2.51,
+      "y": 2.59,
+      "is_depot": false
+    },
+    {
+      "id": "N15",
+      "name": "Stop-15",
+      "x": 18.84,
+      "y": 13.56,
+      "is_depot": false
+    },
+    {
+      "id": "N16",
+      "name": "Stop-16",
+      "x": 17.96,
+      "y": 16.29,
+      "is_depot": false
+    },
+    {
+      "id": "N17",
+      "name": "Stop-17",
+      "x": 12.1,
+      "y": 21.55,
+      "is_depot": false
+    },
+    {
+      "id": "N18",
+      "name": "Stop-18",
+      "x": 8.69,
+      "y": 12.44,
+      "is_depot": false
+    },
+    {
+      "id": "N19",
+      "name": "Stop-19",
+      "x": 18.44,
+      "y": 13.88,
+      "is_depot": false
+    },
+    {
+      "id": "N20",
+      "name": "Stop-20",
+      "x": 19.14,
+      "y": 12.99,
+      "is_depot": false
+    },
+    {
+      "id": "N21",
+      "name": "Stop-21",
+      "x": 15.74,
+      "y": 1.49,
+      "is_depot": false
+    },
+    {
+      "id": "N22",
+      "name": "Stop-22",
+      "x": 5.43,
+      "y": 6.76,
+      "is_depot": false
+    },
+    {
+      "id": "N23",
+      "name": "Stop-23",
+      "x": 2.23,
+      "y": 5.54,
+      "is_depot": false
+    },
+    {
+      "id": "N24",
+      "name": "Stop-24",
+      "x": 2.69,
+      "y": 6.51,
+      "is_depot": false
+    },
+    {
+      "id": "N25",
+      "name": "Stop-25",
+      "x": 14.25,
+      "y": 8.39,
+      "is_depot": false
+    },
+    {
+      "id": "N26",
+      "name": "Stop-26",
+      "x": 8.51,
+      "y": 5.03,
+      "is_depot": false
+    },
+    {
+      "id": "N27",
+      "name": "Stop-27",
+      "x": 6.28,
+      "y": 20.77,
+      "is_depot": false
+    },
+    {
+      "id": "N28",
+      "name": "Stop-28",
+      "x": 14.52,
+      "y": 13.68,
+      "is_depot": false
+    },
+    {
+      "id": "N29",
+      "name": "Stop-29",
+      "x": 4.2,
+      "y": 16.28,
+      "is_depot": false
+    },
+    {
+      "id": "N30",
+      "name": "Stop-30",
+      "x": 4.04,
+      "y": 8.71,
+      "is_depot": false
+    },
+    {
+      "id": "N31",
+      "name": "Stop-31",
+      "x": 21.91,
+      "y": 14.35,
+      "is_depot": false
+    },
+    {
+      "id": "N32",
+      "name": "Stop-32",
+      "x": 12.55,
+      "y": 15.31,
+      "is_depot": false
+    },
+    {
+      "id": "N33",
+      "name": "Stop-33",
+      "x": 18.74,
+      "y": 17.29,
+      "is_depot": false
+    },
+    {
+      "id": "N34",
+      "name": "Stop-34",
+      "x": 5.46,
+      "y": 1.19,
+      "is_depot": false
+    },
+    {
+      "id": "N35",
+      "name": "Stop-35",
+      "x": 7.33,
+      "y": 6.29,
+      "is_depot": false
+    },
+    {
+      "id": "N36",
+      "name": "Stop-36",
+      "x": 5.06,
+      "y": 20.9,
+      "is_depot": false
+    },
+    {
+      "id": "N37",
+      "name": "Stop-37",
+      "x": 19.46,
+      "y": 7.31,
+      "is_depot": false
+    },
+    {
+      "id": "N38",
+      "name": "Stop-38",
+      "x": 14.68,
+      "y": 9.06,
+      "is_depot": false
+    },
+    {
+      "id": "N39",
+      "name": "Stop-39",
+      "x": 20.29,
+      "y": 10.43,
+      "is_depot": false
+    }
+  ],
+  "edges": [
+    {
+      "source": "N0",
+      "target": "N14",
+      "distance_km": 3.83
+    },
+    {
+      "source": "N0",
+      "target": "N7",
+      "distance_km": 5.21
+    },
+    {
+      "source": "N0",
+      "target": "N34",
+      "distance_km": 6.2
+    },
+    {
+      "source": "N1",
+      "target": "N21",
+      "distance_km": 1.57
+    },
+    {
+      "source": "N1",
+      "target": "N10",
+      "distance_km": 4.12
+    },
+    {
+      "source": "N1",
+      "target": "N5",
+      "distance_km": 5.47
+    },
+    {
+      "source": "N2",
+      "target": "N35",
+      "distance_km": 1.41
+    },
+    {
+      "source": "N2",
+      "target": "N22",
+      "distance_km": 1.85
+    },
+    {
+      "source": "N2",
+      "target": "N12",
+      "distance_km": 2.4
+    },
+    {
+      "source": "N3",
+      "target": "N11",
+      "distance_km": 1.73
+    },
+    {
+      "source": "N3",
+      "target": "N16",
+      "distance_km": 1.98
+    },
+    {
+      "source": "N3",
+      "target": "N19",
+      "distance_km": 2.44
+    },
+    {
+      "source": "N4",
+      "target": "N10",
+      "distance_km": 2.59
+    },
+    {
+      "source": "N4",
+      "target": "N21",
+      "distance_km": 4.66
+    },
+    {
+      "source": "N4",
+      "target": "N37",
+      "distance_km": 5.67
+    },
+    {
+      "source": "N5",
+      "target": "N12",
+      "distance_km": 3.53
+    },
+    {
+      "source": "N5",
+      "target": "N26",
+      "distance_km": 4.17
+    },
+    {
+      "source": "N5",
+      "target": "N34",
+      "distance_km": 4.51
+    },
+    {
+      "source": "N6",
+      "target": "N9",
+      "distance_km": 2.15
+    },
+    {
+      "source": "N6",
+      "target": "N30",
+      "distance_km": 3.28
+    },
+    {
+      "source": "N6",
+      "target": "N18",
+      "distance_km": 4.24
+    },
+    {
+      "source": "N7",
+      "target": "N23",
+      "distance_km": 1.59
+    },
+    {
+      "source": "N7",
+      "target": "N24",
+      "distance_km": 2.41
+    },
+    {
+      "source": "N7",
+      "target": "N14",
+      "distance_km": 2.99
+    },
+    {
+      "source": "N8",
+      "target": "N28",
+      "distance_km": 1.57
+    },
+    {
+      "source": "N8",
+      "target": "N38",
+      "distance_km": 3.57
+    },
+    {
+      "source": "N3",
+      "target": "N8",
+      "distance_km": 3.62
+    },
+    {
+      "source": "N9",
+      "target": "N29",
+      "distance_km": 3.61
+    },
+    {
+      "source": "N9",
+      "target": "N18",
+      "distance_km": 3.65
+    },
+    {
+      "source": "N10",
+      "target": "N21",
+      "distance_km": 2.64
+    },
+    {
+      "source": "N11",
+      "target": "N16",
+      "distance_km": 0.75
+    },
+    {
+      "source": "N11",
+      "target": "N19",
+      "distance_km": 2.1
+    },
+    {
+      "source": "N12",
+      "target": "N26",
+      "distance_km": 1.55
+    },
+    {
+      "source": "N12",
+      "target": "N35",
+      "distance_km": 2.64
+    },
+    {
+      "source": "N13",
+      "target": "N37",
+      "distance_km": 1.99
+    },
+    {
+      "source": "N13",
+      "target": "N39",
+      "distance_km": 2.94
+    },
+    {
+      "source": "N4",
+      "target": "N13",
+      "distance_km": 6.51
+    },
+    {
+      "source": "N14",
+      "target": "N23",
+      "distance_km": 3.44
+    },
+    {
+      "source": "N14",
+      "target": "N34",
+      "distance_km": 3.49
+    },
+    {
+      "source": "N15",
+      "target": "N19",
+      "distance_km": 0.57
+    },
+    {
+      "source": "N15",
+      "target": "N20",
+      "distance_km": 0.72
+    },
+    {
+      "source": "N11",
+      "target": "N15",
+      "distance_km": 2.33
+    },
+    {
+      "source": "N16",
+      "target": "N33",
+      "distance_km": 1.45
+    },
+    {
+      "source": "N17",
+      "target": "N27",
+      "distance_km": 6.5
+    },
+    {
+      "source": "N17",
+      "target": "N32",
+      "distance_km": 7.16
+    },
+    {
+      "source": "N17",
+      "target": "N36",
+      "distance_km": 7.81
+    },
+    {
+      "source": "N18",
+      "target": "N32",
+      "distance_km": 4.91
+    },
+    {
+      "source": "N19",
+      "target": "N20",
+      "distance_km": 1.21
+    },
+    {
+      "source": "N20",
+      "target": "N39",
+      "distance_km": 2.87
+    },
+    {
+      "source": "N22",
+      "target": "N35",
+      "distance_km": 2.29
+    },
+    {
+      "source": "N22",
+      "target": "N30",
+      "distance_km": 2.78
+    },
+    {
+      "source": "N23",
+      "target": "N24",
+      "distance_km": 1.24
+    },
+    {
+      "source": "N24",
+      "target": "N30",
+      "distance_km": 2.76
+    },
+    {
+      "source": "N25",
+      "target": "N38",
+      "distance_km": 0.82
+    },
+    {
+      "source": "N8",
+      "target": "N25",
+      "distance_km": 4.54
+    },
+    {
+      "source": "N25",
+      "target": "N28",
+      "distance_km": 6.21
+    },
+    {
+      "source": "N26",
+      "target": "N35",
+      "distance_km": 1.78
+    },
+    {
+      "source": "N2",
+      "target": "N26",
+      "distance_km": 2.29
+    },
+    {
+      "source": "N27",
+      "target": "N36",
+      "distance_km": 1.27
+    },
+    {
+      "source": "N27",
+      "target": "N29",
+      "distance_km": 5.65
+    },
+    {
+      "source": "N3",
+      "target": "N28",
+      "distance_km": 2.75
+    },
+    {
+      "source": "N28",
+      "target": "N32",
+      "distance_km": 2.66
+    },
+    {
+      "source": "N29",
+      "target": "N36",
+      "distance_km": 5.15
+    },
+    {
+      "source": "N20",
+      "target": "N31",
+      "distance_km": 3.42
+    },
+    {
+      "source": "N15",
+      "target": "N31",
+      "distance_km": 3.37
+    },
+    {
+      "source": "N19",
+      "target": "N31",
+      "distance_km": 4.06
+    },
+    {
+      "source": "N8",
+      "target": "N32",
+      "distance_km": 3.95
+    },
+    {
+      "source": "N3",
+      "target": "N32",
+      "distance_km": 4.09
+    },
+    {
+      "source": "N11",
+      "target": "N33",
+      "distance_km": 2.07
+    },
+    {
+      "source": "N3",
+      "target": "N33",
+      "distance_km": 3.59
+    },
+    {
+      "source": "N12",
+      "target": "N34",
+      "distance_km": 3.78
+    },
+    {
+      "source": "N37",
+      "target": "N39",
+      "distance_km": 3.45
+    },
+    {
+      "source": "N28",
+      "target": "N38",
+      "distance_km": 5.45
+    }
+  ]
+}

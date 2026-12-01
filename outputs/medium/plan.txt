@@ -1,0 +1,49 @@
+=== COURIER TRIP PLAN (MEDIUM) ===
+Mode             : deadline_aware
+Vehicle Capacity : 40.0 kg
+Loaded Weight    : 40.00 kg
+Total Value      : 880.91
+DP Table Size    : 51 x 81
+Route Stops (17) : N7 -> N23 -> N30 -> N22 -> N26 -> N5 -> N34 -> N13 -> N19 -> N39 -> N10 -> N1 -> N4 -> N11 -> N16 -> N36 -> N12
+Full Path        : N0 -> N7 -> N23 -> N24 -> N30 -> N22 -> N35 -> N26 -> N5 -> N34 -> N5 -> N1 -> N21 -> N4 -> N13 -> N39 -> N20 -> N19 -> N20 -> N39 -> N37 -> N4 -> N10 -> N1 -> N21 -> N4 -> N37 -> N39 -> N20 -> N15 -> N11 -> N16 -> N3 -> N32 -> N17 -> N27 -> N36 -> N29 -> N9 -> N6 -> N30 -> N22 -> N2 -> N12 -> N34 -> N0
+Total Distance   : 150.20 km
+Est. Trip Time   : 411.5 min
+Late Parcels     : P023, P026, P045, P025, P028, P047, P017, P040, P022, P021, P046
+
+--- Selected Parcels (Loading Order: Last-In First-Out / Reverse Stop) ---
+ID       Dest    Weight  Prio  Deadline   Value
+P026     N12       1.5kg     5      42m    52.6
+P045     N36       1.0kg     1      44m    12.5
+P047     N36       2.0kg     4      57m    42.1
+P028     N16       1.0kg     5      45m    52.5
+P025     N11       1.0kg     5      45m    52.5
+P023     N4        1.0kg     3      39m    32.7
+P017     N1        1.5kg     2      67m    21.8
+P022     N10       2.5kg     3      80m    31.3
+P046     N10       1.0kg     3     174m    30.0
+P040     N39       2.5kg     3      77m    31.4
+P021     N19       4.0kg     5     149m    50.0
+P013     N13       2.5kg     5     139m    50.0
+P037     N34       1.0kg     5     101m    50.6
+P035     N5        2.5kg     3      97m    30.8
+P032     N5        1.0kg     4     169m    40.0
+... (8 more selected parcels)
+
+--- Deferred Parcels (27) ---
+P005     N4        2.5kg     1      33m    12.9
+P048     N3        3.0kg     3      35m    32.8
+P042     N6        4.0kg     3      36m    32.8
+P041     N17       5.0kg     3      38m    32.7
+P002     N8        2.5kg     2      41m    22.6
+P004     N15       2.5kg     1      43m    12.6
+P009     N27       2.5kg     1      49m    12.4
+P049     N23       2.5kg     2      51m    22.3
+P029     N27       3.5kg     3      77m    31.4
+P018     N27       5.0kg     4      79m    41.4
+... (17 more deferred parcels)
+
+--- Stage Timings (ms) ---
+  sorting_ms    : 0.099 ms
+  knapsack_ms   : 0.650 ms
+  dijkstra_ms   : 1.119 ms
+  routing_ms    : 0.146 ms

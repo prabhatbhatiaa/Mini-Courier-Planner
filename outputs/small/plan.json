@@ -1,0 +1,240 @@
+{
+  "dataset_name": "small",
+  "mode": "deadline_aware",
+  "capacity_kg": 15.0,
+  "sorted_parcels": [
+    {
+      "parcel_id": "P01",
+      "destination": "A",
+      "weight_kg": 2.5,
+      "priority": 5,
+      "deadline_min": 25,
+      "value": 53.17
+    },
+    {
+      "parcel_id": "P02",
+      "destination": "C",
+      "weight_kg": 3.0,
+      "priority": 5,
+      "deadline_min": 35,
+      "value": 52.83
+    },
+    {
+      "parcel_id": "P03",
+      "destination": "J",
+      "weight_kg": 2.0,
+      "priority": 4,
+      "deadline_min": 45,
+      "value": 42.5
+    },
+    {
+      "parcel_id": "P09",
+      "destination": "I",
+      "weight_kg": 2.0,
+      "priority": 4,
+      "deadline_min": 50,
+      "value": 42.33
+    },
+    {
+      "parcel_id": "P04",
+      "destination": "H",
+      "weight_kg": 3.5,
+      "priority": 4,
+      "deadline_min": 55,
+      "value": 42.17
+    },
+    {
+      "parcel_id": "P05",
+      "destination": "E",
+      "weight_kg": 2.0,
+      "priority": 5,
+      "deadline_min": 65,
+      "value": 51.83
+    },
+    {
+      "parcel_id": "P10",
+      "destination": "A",
+      "weight_kg": 1.5,
+      "priority": 3,
+      "deadline_min": 70,
+      "value": 31.67
+    },
+    {
+      "parcel_id": "P07",
+      "destination": "F",
+      "weight_kg": 3.5,
+      "priority": 3,
+      "deadline_min": 80,
+      "value": 31.33
+    },
+    {
+      "parcel_id": "P06",
+      "destination": "B",
+      "weight_kg": 4.0,
+      "priority": 2,
+      "deadline_min": 90,
+      "value": 21.0
+    },
+    {
+      "parcel_id": "P12",
+      "destination": "H",
+      "weight_kg": 2.5,
+      "priority": 2,
+      "deadline_min": 95,
+      "value": 20.83
+    },
+    {
+      "parcel_id": "P08",
+      "destination": "G",
+      "weight_kg": 4.5,
+      "priority": 2,
+      "deadline_min": 100,
+      "value": 20.67
+    },
+    {
+      "parcel_id": "P11",
+      "destination": "C",
+      "weight_kg": 5.0,
+      "priority": 1,
+      "deadline_min": 120,
+      "value": 10.0
+    }
+  ],
+  "selected_parcels": [
+    {
+      "parcel_id": "P01",
+      "destination": "A",
+      "weight_kg": 2.5,
+      "priority": 5,
+      "deadline_min": 25,
+      "value": 53.17
+    },
+    {
+      "parcel_id": "P02",
+      "destination": "C",
+      "weight_kg": 3.0,
+      "priority": 5,
+      "deadline_min": 35,
+      "value": 52.83
+    },
+    {
+      "parcel_id": "P03",
+      "destination": "J",
+      "weight_kg": 2.0,
+      "priority": 4,
+      "deadline_min": 45,
+      "value": 42.5
+    },
+    {
+      "parcel_id": "P09",
+      "destination": "I",
+      "weight_kg": 2.0,
+      "priority": 4,
+      "deadline_min": 50,
+      "value": 42.33
+    },
+    {
+      "parcel_id": "P04",
+      "destination": "H",
+      "weight_kg": 3.5,
+      "priority": 4,
+      "deadline_min": 55,
+      "value": 42.17
+    },
+    {
+      "parcel_id": "P05",
+      "destination": "E",
+      "weight_kg": 2.0,
+      "priority": 5,
+      "deadline_min": 65,
+      "value": 51.83
+    }
+  ],
+  "deferred_parcels": [
+    {
+      "parcel_id": "P10",
+      "destination": "A",
+      "weight_kg": 1.5,
+      "priority": 3,
+      "deadline_min": 70,
+      "value": 31.67
+    },
+    {
+      "parcel_id": "P07",
+      "destination": "F",
+      "weight_kg": 3.5,
+      "priority": 3,
+      "deadline_min": 80,
+      "value": 31.33
+    },
+    {
+      "parcel_id": "P06",
+      "destination": "B",
+      "weight_kg": 4.0,
+      "priority": 2,
+      "deadline_min": 90,
+      "value": 21.0
+    },
+    {
+      "parcel_id": "P12",
+      "destination": "H",
+      "weight_kg": 2.5,
+      "priority": 2,
+      "deadline_min": 95,
+      "value": 20.83
+    },
+    {
+      "parcel_id": "P08",
+      "destination": "G",
+      "weight_kg": 4.5,
+      "priority": 2,
+      "deadline_min": 100,
+      "value": 20.67
+    },
+    {
+      "parcel_id": "P11",
+      "destination": "C",
+      "weight_kg": 5.0,
+      "priority": 1,
+      "deadline_min": 120,
+      "value": 10.0
+    }
+  ],
+  "total_weight_kg": 15.0,
+  "total_value": 284.83,
+  "route_stops": [
+    "A",
+    "E",
+    "H",
+    "I",
+    "J",
+    "C"
+  ],
+  "full_path": [
+    "D",
+    "A",
+    "E",
+    "H",
+    "I",
+    "J",
+    "G",
+    "C",
+    "B",
+    "D"
+  ],
+  "total_distance_km": 22.7,
+  "estimated_time_min": 72.5,
+  "late_parcels": [
+    "P02"
+  ],
+  "dp_table_shape": [
+    13,
+    31
+  ],
+  "timings_ms": {
+    "sorting_ms": 0.031,
+    "knapsack_ms": 0.077,
+    "dijkstra_ms": 0.178,
+    "routing_ms": 0.053
+  }
+}

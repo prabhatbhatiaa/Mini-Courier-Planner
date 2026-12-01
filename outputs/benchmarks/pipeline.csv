@@ -1,0 +1,4 @@
+dataset,sorting_ms,knapsack_ms,dijkstra_ms,routing_ms
+small,0.027,0.08,0.157,0.047
+medium,0.129,0.743,1.509,0.103
+large,0.577,7.834,27.309,0.891

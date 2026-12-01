@@ -1,0 +1,171 @@
+{
+  "nodes": [
+    {
+      "id": "D",
+      "name": "Depot",
+      "x": 0.0,
+      "y": 0.0,
+      "is_depot": true
+    },
+    {
+      "id": "A",
+      "name": "Market",
+      "x": 1.8,
+      "y": 1.2,
+      "is_depot": false
+    },
+    {
+      "id": "B",
+      "name": "Library",
+      "x": 3.6,
+      "y": 0.4,
+      "is_depot": false
+    },
+    {
+      "id": "C",
+      "name": "Hospital",
+      "x": 5.4,
+      "y": 1.6,
+      "is_depot": false
+    },
+    {
+      "id": "E",
+      "name": "College",
+      "x": 1.0,
+      "y": 3.2,
+      "is_depot": false
+    },
+    {
+      "id": "F",
+      "name": "Mall",
+      "x": 3.2,
+      "y": 2.8,
+      "is_depot": false
+    },
+    {
+      "id": "G",
+      "name": "Station",
+      "x": 5.0,
+      "y": 3.8,
+      "is_depot": false
+    },
+    {
+      "id": "H",
+      "name": "Park",
+      "x": 2.2,
+      "y": 5.0,
+      "is_depot": false
+    },
+    {
+      "id": "I",
+      "name": "Tech Hub",
+      "x": 4.2,
+      "y": 5.4,
+      "is_depot": false
+    },
+    {
+      "id": "J",
+      "name": "Stadium",
+      "x": 6.4,
+      "y": 5.0,
+      "is_depot": false
+    }
+  ],
+  "edges": [
+    {
+      "source": "D",
+      "target": "A",
+      "distance_km": 2.4
+    },
+    {
+      "source": "D",
+      "target": "B",
+      "distance_km": 4.0
+    },
+    {
+      "source": "D",
+      "target": "E",
+      "distance_km": 3.6
+    },
+    {
+      "source": "A",
+      "target": "B",
+      "distance_km": 2.2
+    },
+    {
+      "source": "A",
+      "target": "E",
+      "distance_km": 2.3
+    },
+    {
+      "source": "A",
+      "target": "F",
+      "distance_km": 2.3
+    },
+    {
+      "source": "B",
+      "target": "C",
+      "distance_km": 2.4
+    },
+    {
+      "source": "B",
+      "target": "F",
+      "distance_km": 2.6
+    },
+    {
+      "source": "C",
+      "target": "F",
+      "distance_km": 2.7
+    },
+    {
+      "source": "C",
+      "target": "G",
+      "distance_km": 2.5
+    },
+    {
+      "source": "E",
+      "target": "F",
+      "distance_km": 2.4
+    },
+    {
+      "source": "E",
+      "target": "H",
+      "distance_km": 2.4
+    },
+    {
+      "source": "F",
+      "target": "G",
+      "distance_km": 2.2
+    },
+    {
+      "source": "F",
+      "target": "H",
+      "distance_km": 2.6
+    },
+    {
+      "source": "F",
+      "target": "I",
+      "distance_km": 3.0
+    },
+    {
+      "source": "G",
+      "target": "I",
+      "distance_km": 2.0
+    },
+    {
+      "source": "G",
+      "target": "J",
+      "distance_km": 2.0
+    },
+    {
+      "source": "H",
+      "target": "I",
+      "distance_km": 2.2
+    },
+    {
+      "source": "I",
+      "target": "J",
+      "distance_km": 2.5
+    }
+  ]
+}

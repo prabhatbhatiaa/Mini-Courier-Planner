@@ -1,0 +1,34 @@
+=== COURIER TRIP PLAN (SMALL) ===
+Mode             : deadline_aware
+Vehicle Capacity : 15.0 kg
+Loaded Weight    : 15.00 kg
+Total Value      : 284.83
+DP Table Size    : 13 x 31
+Route Stops ( 6) : A -> E -> H -> I -> J -> C
+Full Path        : D -> A -> E -> H -> I -> J -> G -> C -> B -> D
+Total Distance   : 22.70 km
+Est. Trip Time   : 72.5 min
+Late Parcels     : P02
+
+--- Selected Parcels (Loading Order: Last-In First-Out / Reverse Stop) ---
+ID       Dest    Weight  Prio  Deadline   Value
+P02      C         3.0kg     5      35m    52.8
+P03      J         2.0kg     4      45m    42.5
+P09      I         2.0kg     4      50m    42.3
+P04      H         3.5kg     4      55m    42.2
+P05      E         2.0kg     5      65m    51.8
+P01      A         2.5kg     5      25m    53.2
+
+--- Deferred Parcels (6) ---
+P10      A         1.5kg     3      70m    31.7
+P07      F         3.5kg     3      80m    31.3
+P06      B         4.0kg     2      90m    21.0
+P12      H         2.5kg     2      95m    20.8
+P08      G         4.5kg     2     100m    20.7
+P11      C         5.0kg     1     120m    10.0
+
+--- Stage Timings (ms) ---
+  sorting_ms    : 0.031 ms
+  knapsack_ms   : 0.077 ms
+  dijkstra_ms   : 0.178 ms
+  routing_ms    : 0.053 ms
