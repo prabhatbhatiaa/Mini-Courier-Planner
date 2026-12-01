@@ -27,10 +27,7 @@ def nearest_neighbor_tsp(
     mode: str = "distance",
     speed_kmh: float = 25.0,
 ) -> List[str]:
-    """
-    Nearest-Neighbor TSP approximation: O(k^2) for k delivery stops.
-    In 'deadline' mode, penalizes choices that would make urgent stops late.
-    """
+    # Greedy nearest-neighbor tour; adds a lateness penalty in deadline mode
     unvisited = list(dict.fromkeys(s for s in stops if s != depot))
     route: List[str] = []
     curr = depot

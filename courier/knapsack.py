@@ -6,10 +6,7 @@ from .models import Parcel
 
 
 def compute_parcel_value(parcel: Parcel) -> float:
-    """
-    Assign a utility score combining priority and deadline urgency.
-    Higher priority and tighter deadlines yield higher value.
-    """
+    # Combine priority with a small bonus for tighter deadlines
     urgency_bonus = max(0.0, 120.0 - parcel.deadline_min) / 30.0
     return round(parcel.priority * 10.0 + urgency_bonus, 2)
 
@@ -17,11 +14,7 @@ def compute_parcel_value(parcel: Parcel) -> float:
 def solve_knapsack(
     parcels: List[Parcel], capacity_kg: float
 ) -> Tuple[List[Parcel], List[Parcel], List[List[float]]]:
-    """
-    0/1 Knapsack using bottom-up Dynamic Programming.
-    Weights are discretized into 0.5 kg units so fractional weights are exact.
-    Time complexity: O(n * W), Space complexity: O(n * W).
-    """
+    # Bottom-up 0/1 Knapsack using 0.5 kg steps so fractional weights index cleanly
     n = len(parcels)
     cap_units = max(0, int(round(capacity_kg * 2)))
 

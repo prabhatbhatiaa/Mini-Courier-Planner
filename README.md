@@ -1,13 +1,21 @@
-<h1 align=center>Mini Courier Planner</h1>
+<h1 align="center">Mini Courier Planner</h1>
 <p align="center">An integrated Python courier-planning prototype that prioritizes parcels, solves 0/1 Knapsack box filling via Dynamic Programming, computes shortest paths with Dijkstra's Algorithm, and generates a delivery route using Nearest-Neighbor TSP approximation.</p>
 
 ---
 
 ![Route map for the small dataset](outputs/small/route_map.png)
 
+## How It Works
+Given a list of pending parcels (`parcels.csv`) and a city road network (`graph.json`), the planner runs a four-stage pipeline to build a single delivery trip:
+
+1. **Prioritization (Merge Sort):** Parcels are sorted by earliest delivery deadline first, breaking ties by priority (1–5) and parcel ID. Merge Sort is used as the primary sorter because it is stable and guarantees $O(n \log n)$ time even on already-sorted or reverse-sorted lists. Quick Sort is also implemented for runtime comparison.
+2. **Box Filling (0/1 Knapsack DP):** Because a delivery van has a fixed weight limit and parcels cannot be split, a bottom-up Dynamic Programming table picks the subset of parcels that maximizes total utility value without exceeding capacity. Weights are scaled into `0.5 kg` units so fractional weights map cleanly to integer columns. Remaining parcels are marked as deferred.
+3. **Shortest Paths (Dijkstra's Algorithm):** Using a min-heap priority queue, Dijkstra computes the shortest road distance and junction-by-junction path between the depot and every selected delivery stop.
+4. **Route & Loading Plan (Nearest-Neighbor TSP):** Starting from the depot, the router greedily picks the next stop—either by pure shortest distance (`distance` mode) or by balancing distance against upcoming deadlines (`deadline_aware` mode)—and returns to the depot. Selected parcels are then listed in reverse visit order (LIFO) so items for the first stop sit closest to the van door.
+
 ## Requirements
 - Python 3.10 or newer
-- Standard library for all core algorithms and unit tests
+- Standard library only for all core algorithms and unit tests
 - `matplotlib` for route maps, packing charts, benchmark plots, and terminal screenshot proofs
 
 ## Execution Steps
@@ -34,6 +42,18 @@ python scripts/capture_outputs.py                        # generate terminal pro
 | `--all` | off | Print every selected and deferred parcel |
 | `--no-charts` | off | Skip generating PNG figures |
 
+## Sample Datasets & Outputs
+| Dataset | Nodes | Roads | Parcels | Default Capacity | Generated Outputs |
+|---|---|---|---|---|---|
+| `small` | 10 | 19 | 12 | 15 kg | `outputs/small/` (full route map with road weights) |
+| `medium` | 40 | 86 | 50 | 40 kg | `outputs/medium/` |
+| `large` | 200 | 422 | 250 | 100 kg | `outputs/large/` |
+
+Each run writes:
+- `plan.txt` & `plan.json` — trip summary, loading order, deferred list, and stage timings
+- `dp_table.csv` — full 0/1 Knapsack DP matrix for verification
+- `route_map.png` & `packing_plan.png` — visual route and weight/value breakdown
+
 ## Project Structure
 ```text
 courier/        models, sorting, knapsack, graph, routing, planner, report, visualize, cli
@@ -53,6 +73,46 @@ docs/           DESIGN.md, REPORT.md, screenshots/
 | **Phase 3:** Route Maker & Graph | `courier/graph.py`, `courier/routing.py` | `outputs/*/route_map.png`, `02_path_query.png` |
 | **Phase 4:** Performance & Testing | `tests/test_courier.py`, `benchmarks/benchmark.py` | `outputs/benchmarks/`, `04_unit_tests.png` |
 | **Phase 5:** Final Report & Demo | `courier/cli.py`, `scripts/capture_outputs.py` | [docs/REPORT.md](docs/REPORT.md), `docs/screenshots/` |
+
+## Visuals & Proof Screenshots
+
+<details>
+<summary><strong>Route Maps & Packing Plans (Small, Medium, Large)</strong></summary>
+
+#### Small Dataset (10 nodes, 15 kg)
+![Small packing plan](outputs/small/packing_plan.png)
+
+#### Medium Dataset (40 nodes, 40 kg)
+![Medium route map](outputs/medium/route_map.png)
+![Medium packing plan](outputs/medium/packing_plan.png)
+
+#### Large Dataset (200 nodes, 100 kg)
+![Large route map](outputs/large/route_map.png)
+![Large packing plan](outputs/large/packing_plan.png)
+
+</details>
+
+<details>
+<summary><strong>Benchmark & Scaling Charts</strong></summary>
+
+![Sorting comparison](outputs/benchmarks/sorting.png)
+![Knapsack DP scaling](outputs/benchmarks/knapsack.png)
+![TSP runtime](outputs/benchmarks/tsp_runtime.png)
+![Pipeline stage breakdown](outputs/benchmarks/pipeline_stages.png)
+
+</details>
+
+<details>
+<summary><strong>Terminal Output & Unit Test Proofs</strong></summary>
+
+![Small dataset plan output](docs/screenshots/01_plan_small.png)
+![Dijkstra shortest path query](docs/screenshots/02_path_query.png)
+![Multi-dataset demo output](docs/screenshots/03_demo_all.png)
+![Unit tests passing](docs/screenshots/04_unit_tests.png)
+
+</details>
+
+---
 
 **Name:** Prabhat Bhatia  
 **Roll No:** 2501410006  

@@ -4,10 +4,7 @@ T = TypeVar("T")
 
 
 def merge_sort(items: List[T], key: Callable[[T], tuple]) -> List[T]:
-    """
-    Stable Merge Sort: O(n log n) worst-case time, O(n) auxiliary space.
-    Chosen as the primary sorter because stability preserves tie-breaking order.
-    """
+    # Stable O(n log n) sort; keeps tie-breaking order intact
     if len(items) <= 1:
         return list(items)
 
@@ -34,10 +31,7 @@ def _merge(left: List[T], right: List[T], key: Callable[[T], tuple]) -> List[T]:
 
 
 def quick_sort(items: List[T], key: Callable[[T], tuple]) -> List[T]:
-    """
-    Quick Sort (3-way partition): O(n log n) average time, O(n^2) worst-case.
-    Included for runtime comparison against Merge Sort in benchmarks.
-    """
+    # 3-way quick sort kept for benchmark comparisons against merge sort
     if len(items) <= 1:
         return list(items)
 

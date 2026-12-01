@@ -1,23 +1,22 @@
-# Phase 1: Courier Problem Design & Algorithm Selection
+# Phase 1: Problem Design & Algorithm Choices
 
 **Student:** Prabhat Bhatia (Roll No: 2501410006)  
 **Course:** Design & Analysis of Algorithms (`ETCCDA302`)
 
-## 1. Problem Formulation
-Given a set of customer parcels $P = \{p_1, p_2, \dots, p_n\}$ and a weighted undirected road network $G = (V, E)$ with a designated depot $D \in V$, the goal is to:
-1. Prioritize parcels by delivery deadline and urgency.
-2. Select an optimal subset of parcels $S \subseteq P$ whose total weight does not exceed vehicle capacity $W$, maximizing total utility value.
-3. Determine shortest paths between all selected delivery stops and the depot.
-4. Construct an ordered round-trip delivery route starting and ending at $D$.
+## 1. Problem Overview
+A local courier van starts at a central depot, has a fixed weight limit $W$ (in kg), and has a backlog of parcels waiting to go out. Each parcel has a destination on the city road map, a weight, a priority rating (1 to 5), and a delivery deadline in minutes.
 
-## 2. Data Design
-- **Parcel (`courier/models.py`):** `parcel_id`, `destination` (node ID), `weight_kg`, `priority` (1–5), `deadline_min`, and computed `value`.
-- **Graph (`data/*/graph.json`):** `nodes` (`id`, `name`, `x`, `y`, `is_depot`) and `edges` (`source`, `target`, `distance_km`), stored in memory as an adjacency list (`Dict[str, List[Tuple[str, float]]]`).
+Because we can only carry so much weight in one trip, the planner has to answer three questions in order:
+1. Which parcels are most urgent?
+2. Which combination of parcels gives the best overall value without overloading the van?
+3. What is the shortest practical route to drop them all off and return to the depot?
 
-## 3. Algorithm Selection & Justification
-| Stage | Chosen Algorithm | Time Complexity | Why Selected |
-|---|---|---|---|
-| **Prioritization** | **Merge Sort** | $O(n \log n)$ worst-case | Guaranteed $O(n \log n)$ performance and **stability**, preserving tie-breaking order across equal deadlines/priorities. Quick Sort is also implemented for comparison. |
-| **Box Filling** | **0/1 Knapsack (Bottom-Up DP)** | $O(n \cdot W_u)$ | Guarantees optimal subset selection for indivisible parcels. Weights are scaled by $2\times$ ($0.5\text{ kg}$ units) so fractional weights map cleanly to integer DP indices. |
-| **Shortest Paths** | **Dijkstra's Algorithm (Min-Heap)** | $O((V + E) \log V)$ | Road distances are strictly non-negative, making binary-heap Dijkstra optimal and fast for sparse road graphs. |
-| **Route Ordering** | **Nearest-Neighbor TSP Heuristic** | $O(k^2)$ for $k$ stops | Exact TSP is $O(k!)$ or $O(k^2 2^k)$, which becomes infeasible as stops grow. Nearest-Neighbor (with optional deadline-awareness) produces fast, practical routes. |
+## 2. Data Representation
+- **Parcels (`courier/models.py`):** Stored as `Parcel` dataclasses loaded from `parcels.csv`. Each parcel gets a utility score (`value`) based on its priority and how tight its deadline is.
+- **Road Network (`data/*/graph.json`):** Modeled as an undirected weighted graph where nodes are junctions/customers (with `(x, y)` coordinates for plotting) and edges are roads with distances in km. In code, `RoadGraph` keeps an adjacency list (`Dict[str, List[Tuple[str, float]]]`) so Dijkstra only scans actual neighbors.
+
+## 3. Why These Algorithms?
+- **Merge Sort over Quick Sort for the main pipeline:** Both run in $O(n \log n)$ on average, but Merge Sort is *stable* and stays $O(n \log n)$ even on awkward inputs. Stability matters when two parcels share the same deadline—their relative priority/ID order stays intact. Quick Sort is still included in `sorting.py` so we can compare both in `benchmark.py`.
+- **0/1 Knapsack (Bottom-Up DP) for box filling:** Parcels are indivisible—you either load a box or leave it for the next trip—so greedy fractional knapsack doesn't apply. Since parcel weights come in `0.5 kg` steps (e.g., `1.5`, `2.5`), multiplying weights and capacity by 2 turns everything into clean integer table indices.
+- **Dijkstra's Algorithm for road distances:** All road lengths are positive, so binary-heap Dijkstra finds exact shortest paths from the depot and between stops in $O((V + E) \log V)$ time.
+- **Nearest-Neighbor TSP for stop ordering:** Finding the absolute shortest tour across $k$ stops is NP-hard ($O(k^2 2^k)$ with Held-Karp DP), which blows up quickly on the 50-stop `large` dataset. Nearest-Neighbor runs in $O(k^2)$ and easily supports a `deadline_aware` penalty so urgent stops aren't pushed to the end of the trip.

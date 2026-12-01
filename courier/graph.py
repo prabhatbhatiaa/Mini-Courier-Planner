@@ -45,10 +45,6 @@ class RoadGraph:
         return graph
 
     def dijkstra(self, source: str) -> Tuple[Dict[str, float], Dict[str, str]]:
-        """
-        Single-source shortest paths using a min-heap priority queue.
-        Time complexity: O((V + E) log V), Space complexity: O(V).
-        """
         dist: Dict[str, float] = {nid: float("inf") for nid in self.nodes}
         prev: Dict[str, str] = {}
         dist[source] = 0.0
@@ -56,7 +52,7 @@ class RoadGraph:
 
         while pq:
             d, u = heapq.heappop(pq)
-            if d > dist[u]:
+            if d > dist[u]:  # skip stale heap entries
                 continue
             for v, weight in self.adj[u]:
                 nd = d + weight
